@@ -1,0 +1,200 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+/* Header */
+
+header{
+display:grid;
+grid-template-columns:1fr auto;
+align-items:center;
+padding:20px 8%;
+background:#111;
+color:#fff;
+position:relative;
+}
+
+.logo{
+font-size:28px;
+}
+
+#menu{
+display:none;
+}
+
+.icon{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+nav{
+display:grid;
+grid-template-columns:repeat(4,auto);
+gap:20px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+transition:.4s;
+}
+
+nav a:hover{
+color:red;
+}
+
+/* Hero */
+
+.hero{
+padding:60px 8%;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero span{
+color:red;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:red;
+color:#fff;
+cursor:pointer;
+transition:.4s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#111;
+}
+
+/* Grid */
+
+.projects{
+padding:50px 8%;
+}
+
+.projects h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.box{
+height:180px;
+background:red;
+color:#fff;
+font-size:60px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:10px;
+transition:.5s;
+}
+
+.box:hover{
+transform:translateY(-10px) scale(1.05);
+background:#111;
+}
+
+/* Footer */
+/* Skills */
+
+.skills{
+padding:50px 8%;
+}
+
+.skills h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.skill{
+background:#fff;
+height:120px;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:22px;
+font-weight:bold;
+
+border-radius:10px;
+transition:.5s;
+}
+
+.skill:hover{
+background:red;
+color:#fff;
+transform:translateY(-10px) scale(1.05);
+}
+
+footer{
+margin-top:50px;
+background:#111;
+color:#fff;
+text-align:center;
+padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:450px){
+
+.icon{
+display:block;
+}
+
+nav{
+display:none;
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#111;
+grid-template-columns:1fr;
+text-align:center;
+}
+
+nav a{
+padding:15px;
+}
+
+#menu:checked~nav{
+display:grid;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+}
